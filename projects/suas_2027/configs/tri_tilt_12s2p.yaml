@@ -1,0 +1,30 @@
+name: Tri-Tilt 12S2P SA88 Baseline
+mode: xcopter
+auw_g: 9800
+num_motors: 2
+env:
+  elevation_m: 150
+  temp_c: 22.0
+  qnh_hpa: 1013.25
+battery:
+  series: 12
+  parallel: 2
+  cell_mah: 10500
+  cell_v_nom: 3.45
+  cell_r_ohm: 0.002
+  max_discharge: 0.85
+esc:
+  cont_a: 200
+  max_a: 250
+  r_ohm: 0.0005
+motor:
+  kv: 190
+  i0_amp: 1.8
+  r_ohm: 0.0171
+  mass_g: 680
+prop:
+  diameter_in: 24
+  pitch_in: 10
+  blades: 2
+  p_const: 1.15
+  t_const: 1.0
